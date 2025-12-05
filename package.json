@@ -1,9 +1,12 @@
 {
-  "name": "miduconf-mcp",
+  "name": "@iflow-mcp/miduconf-mcp",
   "version": "1.0.0",
   "description": "MCP (Model Context Protocol) server with YouTube API integration tools for searching videos, getting channel information, and retrieving playlist items.",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "miduconf-mcp": "./bin/miduconf-mcp.js"
+  },
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc -p tsconfig.build.json && chmod 755 ./dist/index.js",
@@ -19,7 +22,8 @@
     "@modelcontextprotocol/sdk": "^1.17.5",
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
-    "googleapis": "^159.0.0"
+    "googleapis": "^159.0.0",
+    "zod": "^4.1.13"
   },
   "devDependencies": {
     "@types/node": "^24.3.1",
